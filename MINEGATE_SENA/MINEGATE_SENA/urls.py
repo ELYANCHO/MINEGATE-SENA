@@ -21,4 +21,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('',include('core.urls')),
     path('auth/',include('usuarios.urls')),
+    path('visita_externa/', include('visitaExterna.urls')),
+    path('visita_interna/', include('visitaInterna.urls')),
 ]

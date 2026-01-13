@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'core',
     'bootstrap5',
     'usuarios',
+    'visitaExterna',
+    'visitaInterna',
 ]
 
 MIDDLEWARE = [
